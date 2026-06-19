@@ -1,0 +1,4 @@
+{
+    "SendUri": "https://xxxxx.azurewebsites.net/api/OMSInject",
+    "SendApiKey": "xxxxxxx"
+}
